@@ -84,13 +84,13 @@ export default async function DashboardPage() {
 
           {/* QR Code Display */}
           <div className="flex flex-col items-center">
-            <div className="bg-white p-6 rounded-lg border-4 border-gray-200 shadow-inner mb-4">
+            <div className="bg-white p-3 sm:p-6 rounded-lg border-4 border-gray-200 shadow-inner mb-4">
               <img
                 src={qrCodeDataUrl}
                 alt="活動報到 QR Code"
                 width={256}
                 height={256}
-                className="w-64 h-64 min-w-48 min-h-48 shrink-0 md:w-80 md:h-80"
+                className="size-48 max-w-none shrink-0 sm:size-64 md:size-80"
               />
             </div>
 
