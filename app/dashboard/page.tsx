@@ -88,7 +88,9 @@ export default async function DashboardPage() {
               <img
                 src={qrCodeDataUrl}
                 alt="活動報到 QR Code"
-                className="w-64 h-64 md:w-80 md:h-80"
+                width={256}
+                height={256}
+                className="w-64 h-64 min-w-48 min-h-48 shrink-0 md:w-80 md:h-80"
               />
             </div>
 
